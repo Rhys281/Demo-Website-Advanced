@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Services — VoltMaster Electric Brisbane</title>
+  <meta name="description" content="Full-range electrical services in Brisbane — residential, commercial, emergency, solar, switchboards, lighting design and more. Free quotes available."/>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { primary:'#000000','primary-container':'#0d1c32','on-primary':'#ffffff','on-primary-container':'#76849f','secondary-container':'#fdbf35','on-secondary-container':'#6e4f00','secondary-fixed':'#fabd32','surface':'#f6fafe','surface-container-low':'#f0f4f8','surface-container':'#eaeef2','surface-container-lowest':'#ffffff','on-surface':'#171c1f','on-surface-variant':'#44474d','outline-variant':'#c5c6cd','outline':'#75777e','inverse-primary':'#b9c7e4','surface-tint':'#515f78','error':'#ba1a1a','on-error':'#ffffff' },
+        fontFamily: { display:['Hanken Grotesk','sans-serif'], body:['Work Sans','sans-serif'], mono:['JetBrains Mono','monospace'] },
+        maxWidth: { site:'1280px' }
+      }}
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased overflow-x-hidden" data-page="services">
+<div id="scroll-progress"></div>
+
+<!-- ═══ HEADER ═══════════════════════════════════════════════ -->
+<header id="main-header" class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant">
+  <div class="max-w-site mx-auto px-4 md:px-6 flex justify-between items-center h-20">
+    <a href="index.html" class="flex items-center gap-2 font-display font-extrabold text-2xl text-primary">
+      <span class="material-symbols-outlined text-secondary-container text-3xl brand-bolt" style="font-variation-settings:'FILL' 1">bolt</span>VoltMaster Electric
+    </a>
+    <nav class="hidden md:flex items-center gap-8">
+      <a href="index.html"    class="nav-link">Home</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="about.html"    class="nav-link">About</a>
+      <a href="contact.html"  class="nav-link">Contact</a>
+    </nav>
+    <div class="hidden md:flex items-center gap-4">
+      <a href="tel:0123456789" class="flex items-center gap-1 text-sm font-mono font-semibold text-primary hover:text-secondary-container transition-colors"><span class="material-symbols-outlined text-lg">call</span>0123 456 789</a>
+      <a href="contact.html" class="btn-press cta-shimmer text-on-secondary-container font-mono font-semibold text-sm px-5 py-2.5 rounded flex items-center gap-1">Get a Quote<span class="material-symbols-outlined text-base">arrow_forward</span></a>
+    </div>
+    <button id="menu-toggle" class="md:hidden p-2 text-primary"><span class="material-symbols-outlined">menu</span></button>
+  </div>
+  <div id="mobile-menu" class="hidden flex-col bg-surface border-t border-outline-variant px-4 py-4 gap-2 md:hidden">
+    <a href="index.html"    class="nav-link py-3 border-b border-outline-variant block">Home</a>
+    <a href="services.html" class="nav-link py-3 border-b border-outline-variant block">Services</a>
+    <a href="about.html"    class="nav-link py-3 border-b border-outline-variant block">About</a>
+    <a href="contact.html"  class="nav-link py-3 block">Contact</a>
+    <a href="contact.html"  class="cta-shimmer text-on-secondary-container font-mono font-semibold text-sm px-5 py-3 rounded text-center mt-2 block">Get a Quote</a>
+  </div>
+</header>
+
+<!-- ═══ PAGE HERO ═════════════════════════════════════════════ -->
+<section class="page-hero pt-40 pb-24">
+  <div class="relative z-10 max-w-site mx-auto px-4 md:px-6 text-center">
+    <div class="hero-badge inline-flex items-center gap-2 bg-secondary-container/20 border border-secondary-container/40 text-secondary-container px-4 py-1.5 rounded-full mb-6">
+      <span class="material-symbols-outlined text-base" style="font-variation-settings:'FILL' 1">electrical_services</span>
+      <span class="font-mono text-xs font-bold tracking-widest">FULL SERVICE ELECTRICIANS</span>
+    </div>
+    <h1 class="hero-h1 font-display font-extrabold text-white text-5xl md:text-6xl mb-4">Our Services</h1>
+    <p class="hero-sub text-inverse-primary text-lg max-w-2xl mx-auto">From a single power point to a full commercial fit-out — we handle every electrical job with the same level of care, expertise, and attention to detail.</p>
+  </div>
+</section>
+
+<!-- ═══ ALL SERVICES ══════════════════════════════════════════ -->
+<section class="py-20 md:py-28 bg-surface" id="services">
+  <div class="max-w-site mx-auto px-4 md:px-6">
+    <div class="stagger-children grid grid-cols-1 md:grid-cols-2 gap-8">
+
+      <!-- Residential -->
+      <div class="service-card bg-surface-container-lowest border border-outline-variant rounded-2xl p-8">
+        <div class="flex items-start gap-5 mb-6">
+          <div class="w-14 h-14 bg-primary-container rounded-xl flex items-center justify-center flex-shrink-0">
+            <span class="material-symbols-outlined text-secondary-container text-3xl">home</span>
+          </div>
+          <div>
+            <h2 class="font-display font-bold text-2xl text-primary">Residential Electrical</h2>
+            <div class="electric-divider mt-2"></div>
+          </div>
+        </div>
+        <p class="text-on-surface-variant text-sm leading-relaxed mb-5">Whether you're building a new home, renovating, or need urgent repairs — our licensed electricians handle every residential electrical need to the highest standard.</p>
+        <ul class="grid grid-cols-2 gap-2 text-sm text-on-surface-variant mb-6">
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>New wiring & rewiring</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Lighting installation</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Power point installation</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Ceiling fan installation</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Smoke alarm compliance</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Fault finding & repairs</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Pool & spa electrical</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Security systems</li>
+        </ul>
+        <a href="contact.html" class="cta-shimmer btn-press text-on-secondary-container font-mono font-bold text-sm px-6 py-3 rounded inline-flex items-center gap-2">Get a Free Quote<span class="material-symbols-outlined text-base">arrow_forward</span></a>
+      </div>
+
+      <!-- Commercial -->
+      <div class="service-card bg-surface-container-lowest border border-outline-variant rounded-2xl p-8">
+        <div class="flex items-start gap-5 mb-6">
+          <div class="w-14 h-14 bg-primary-container rounded-xl flex items-center justify-center flex-shrink-0">
+            <span class="material-symbols-outlined text-secondary-container text-3xl">domain</span>
+          </div>
+          <div>
+            <h2 class="font-display font-bold text-2xl text-primary">Commercial Electrical</h2>
+            <div class="electric-divider mt-2"></div>
+          </div>
+        </div>
+        <p class="text-on-surface-variant text-sm leading-relaxed mb-5">We understand that business downtime costs money. Our commercial team works efficiently and around your schedule to deliver outstanding results with zero disruption.</p>
+        <ul class="grid grid-cols-2 gap-2 text-sm text-on-surface-variant mb-6">
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Office fit-outs</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Retail electrical</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Warehouse wiring</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Industrial electrical</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Maintenance contracts</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Compliance testing</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Strata electrical</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>3-phase power</li>
+        </ul>
+        <a href="contact.html" class="cta-shimmer btn-press text-on-secondary-container font-mono font-bold text-sm px-6 py-3 rounded inline-flex items-center gap-2">Get a Free Quote<span class="material-symbols-outlined text-base">arrow_forward</span></a>
+      </div>
+
+      <!-- Emergency -->
+      <div class="service-card bg-surface-container-lowest border border-outline-variant rounded-2xl p-8 relative">
+        <div class="absolute top-4 right-4 flex items-center gap-2 bg-error/10 px-3 py-1 rounded-full">
+          <span class="w-2 h-2 rounded-full bg-error animate-pulse block"></span>
+          <span class="font-mono text-xs text-error font-bold">LIVE 24/7</span>
+        </div>
+        <div class="flex items-start gap-5 mb-6">
+          <div class="w-14 h-14 bg-error/10 rounded-xl flex items-center justify-center flex-shrink-0">
+            <span class="material-symbols-outlined text-error text-3xl">emergency</span>
+          </div>
+          <div>
+            <h2 class="font-display font-bold text-2xl text-primary">Emergency 24/7</h2>
+            <div class="electric-divider mt-2"></div>
+          </div>
+        </div>
+        <p class="text-on-surface-variant text-sm leading-relaxed mb-5">Electrical emergencies don't wait for business hours — and neither do we. Our emergency electricians are available around the clock with an average response time of just 45 minutes.</p>
+        <ul class="grid grid-cols-2 gap-2 text-sm text-on-surface-variant mb-6">
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-error text-sm">warning</span>Power outages</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-error text-sm">warning</span>Tripped switchboard</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-error text-sm">warning</span>Sparking outlets</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-error text-sm">warning</span>Burning smells</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-error text-sm">warning</span>Storm damage</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-error text-sm">warning</span>Electric shocks</li>
+        </ul>
+        <a href="tel:0123456789" class="bg-error text-on-error font-mono font-bold text-sm px-6 py-3 rounded inline-flex items-center gap-2 hover:bg-red-700 transition-colors btn-press">
+          <span class="material-symbols-outlined text-base" style="font-variation-settings:'FILL' 1">call</span>CALL NOW — 0123 456 789
+        </a>
+      </div>
+
+      <!-- Switchboards -->
+      <div class="service-card bg-surface-container-lowest border border-outline-variant rounded-2xl p-8">
+        <div class="flex items-start gap-5 mb-6">
+          <div class="w-14 h-14 bg-primary-container rounded-xl flex items-center justify-center flex-shrink-0">
+            <span class="material-symbols-outlined text-secondary-container text-3xl">electric_meter</span>
+          </div>
+          <div>
+            <h2 class="font-display font-bold text-2xl text-primary">Switchboard Upgrades</h2>
+            <div class="electric-divider mt-2"></div>
+          </div>
+        </div>
+        <p class="text-on-surface-variant text-sm leading-relaxed mb-5">An outdated switchboard is one of the most common causes of house fires in Australia. Our switchboard specialists ensure your property is safe and fully compliant with current standards.</p>
+        <ul class="grid grid-cols-2 gap-2 text-sm text-on-surface-variant mb-6">
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Full board upgrades</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>RCD installation</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Circuit breaker replacement</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Meter box upgrades</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Compliance certs</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Free inspections</li>
+        </ul>
+        <a href="contact.html" class="cta-shimmer btn-press text-on-secondary-container font-mono font-bold text-sm px-6 py-3 rounded inline-flex items-center gap-2">Get a Free Quote<span class="material-symbols-outlined text-base">arrow_forward</span></a>
+      </div>
+
+      <!-- Solar & EV -->
+      <div class="service-card bg-surface-container-lowest border border-outline-variant rounded-2xl p-8">
+        <div class="flex items-start gap-5 mb-6">
+          <div class="w-14 h-14 bg-primary-container rounded-xl flex items-center justify-center flex-shrink-0">
+            <span class="material-symbols-outlined text-secondary-container text-3xl">solar_power</span>
+          </div>
+          <div>
+            <h2 class="font-display font-bold text-2xl text-primary">Solar & EV Charging</h2>
+            <div class="electric-divider mt-2"></div>
+          </div>
+        </div>
+        <p class="text-on-surface-variant text-sm leading-relaxed mb-5">Brisbane's sunshine is one of our greatest resources. Our CEC-accredited solar team helps you harness it — cutting your power bills and reducing your carbon footprint.</p>
+        <ul class="grid grid-cols-2 gap-2 text-sm text-on-surface-variant mb-6">
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Solar panel systems</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Battery storage</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Tesla Powerwall</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>EV home chargers</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>System monitoring</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>QLD rebate eligible</li>
+        </ul>
+        <a href="contact.html" class="cta-shimmer btn-press text-on-secondary-container font-mono font-bold text-sm px-6 py-3 rounded inline-flex items-center gap-2">Get a Free Quote<span class="material-symbols-outlined text-base">arrow_forward</span></a>
+      </div>
+
+      <!-- Lighting -->
+      <div class="service-card bg-surface-container-lowest border border-outline-variant rounded-2xl p-8">
+        <div class="flex items-start gap-5 mb-6">
+          <div class="w-14 h-14 bg-primary-container rounded-xl flex items-center justify-center flex-shrink-0">
+            <span class="material-symbols-outlined text-secondary-container text-3xl">light</span>
+          </div>
+          <div>
+            <h2 class="font-display font-bold text-2xl text-primary">Lighting Design</h2>
+            <div class="electric-divider mt-2"></div>
+          </div>
+        </div>
+        <p class="text-on-surface-variant text-sm leading-relaxed mb-5">Great lighting transforms a space. Our lighting specialists design and install bespoke solutions — from subtle ambient lighting to dramatic feature statements and smart home integration.</p>
+        <ul class="grid grid-cols-2 gap-2 text-sm text-on-surface-variant mb-6">
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>LED downlight install</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Feature lighting</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Outdoor & garden</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Smart home lighting</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Commercial lighting</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Energy efficiency</li>
+        </ul>
+        <a href="contact.html" class="cta-shimmer btn-press text-on-secondary-container font-mono font-bold text-sm px-6 py-3 rounded inline-flex items-center gap-2">Get a Free Quote<span class="material-symbols-outlined text-base">arrow_forward</span></a>
+      </div>
+
+      <!-- Safety Testing -->
+      <div class="service-card bg-surface-container-lowest border border-outline-variant rounded-2xl p-8">
+        <div class="flex items-start gap-5 mb-6">
+          <div class="w-14 h-14 bg-primary-container rounded-xl flex items-center justify-center flex-shrink-0">
+            <span class="material-symbols-outlined text-secondary-container text-3xl">security</span>
+          </div>
+          <div>
+            <h2 class="font-display font-bold text-2xl text-primary">Safety Testing</h2>
+            <div class="electric-divider mt-2"></div>
+          </div>
+        </div>
+        <p class="text-on-surface-variant text-sm leading-relaxed mb-5">Regular electrical safety testing protects your family, your tenants, and your business. We provide comprehensive inspections and legally required compliance reports.</p>
+        <ul class="grid grid-cols-2 gap-2 text-sm text-on-surface-variant mb-6">
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>RCD testing</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Smoke alarm testing</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Safety inspections</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Compliance reports</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Pre-purchase checks</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Rental inspections</li>
+        </ul>
+        <a href="contact.html" class="cta-shimmer btn-press text-on-secondary-container font-mono font-bold text-sm px-6 py-3 rounded inline-flex items-center gap-2">Get a Free Quote<span class="material-symbols-outlined text-base">arrow_forward</span></a>
+      </div>
+
+      <!-- Data & NBN -->
+      <div class="service-card bg-surface-container-lowest border border-outline-variant rounded-2xl p-8">
+        <div class="flex items-start gap-5 mb-6">
+          <div class="w-14 h-14 bg-primary-container rounded-xl flex items-center justify-center flex-shrink-0">
+            <span class="material-symbols-outlined text-secondary-container text-3xl">cable</span>
+          </div>
+          <div>
+            <h2 class="font-display font-bold text-2xl text-primary">Data & NBN</h2>
+            <div class="electric-divider mt-2"></div>
+          </div>
+        </div>
+        <p class="text-on-surface-variant text-sm leading-relaxed mb-5">Stay connected with our structured cabling and data services. Whether you need a single extra data point or a full office network infrastructure, we've got you covered.</p>
+        <ul class="grid grid-cols-2 gap-2 text-sm text-on-surface-variant mb-6">
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Data point installation</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>NBN connection</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Structured cabling</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>TV antenna install</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>CCTV & intercom</li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container text-sm">check</span>Office networking</li>
+        </ul>
+        <a href="contact.html" class="cta-shimmer btn-press text-on-secondary-container font-mono font-bold text-sm px-6 py-3 rounded inline-flex items-center gap-2">Get a Free Quote<span class="material-symbols-outlined text-base">arrow_forward</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ HOW IT WORKS ═══════════════════════════════════════════ -->
+<section class="py-20 bg-primary-container">
+  <div class="max-w-site mx-auto px-4 md:px-6">
+    <div class="reveal text-center mb-14">
+      <span class="font-mono text-xs text-secondary-container tracking-widest uppercase">Simple Process</span>
+      <h2 class="font-display font-bold text-white text-4xl mt-2 mb-3">How It Works</h2>
+      <div class="electric-divider mx-auto"></div>
+    </div>
+    <div class="stagger-children grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+      <div class="text-center p-6 glass rounded-2xl border border-white/10">
+        <div class="w-14 h-14 bg-secondary-container rounded-full flex items-center justify-center mx-auto mb-4 font-display font-extrabold text-primary-container text-xl">1</div>
+        <span class="material-symbols-outlined text-secondary-container text-3xl mb-3 block" style="font-variation-settings:'FILL' 1">call</span>
+        <h3 class="font-display font-bold text-white text-lg mb-2">Call or Quote</h3>
+        <p class="text-inverse-primary text-sm">Phone us or fill out the online form. Free, no-obligation quote every time.</p>
+      </div>
+      <div class="text-center p-6 glass rounded-2xl border border-white/10">
+        <div class="w-14 h-14 bg-secondary-container rounded-full flex items-center justify-center mx-auto mb-4 font-display font-extrabold text-primary-container text-xl">2</div>
+        <span class="material-symbols-outlined text-secondary-container text-3xl mb-3 block" style="font-variation-settings:'FILL' 1">price_check</span>
+        <h3 class="font-display font-bold text-white text-lg mb-2">Fixed Price</h3>
+        <p class="text-inverse-primary text-sm">We assess your job and give a fixed price — what we quote is what you pay.</p>
+      </div>
+      <div class="text-center p-6 glass rounded-2xl border border-white/10">
+        <div class="w-14 h-14 bg-secondary-container rounded-full flex items-center justify-center mx-auto mb-4 font-display font-extrabold text-primary-container text-xl">3</div>
+        <span class="material-symbols-outlined text-secondary-container text-3xl mb-3 block" style="font-variation-settings:'FILL' 1">handyman</span>
+        <h3 class="font-display font-bold text-white text-lg mb-2">We Do The Work</h3>
+        <p class="text-inverse-primary text-sm">Our licensed electricians arrive on time and complete the job to AS/NZS 3000 standard.</p>
+      </div>
+      <div class="text-center p-6 glass rounded-2xl border border-white/10">
+        <div class="w-14 h-14 bg-secondary-container rounded-full flex items-center justify-center mx-auto mb-4 font-display font-extrabold text-primary-container text-xl">4</div>
+        <span class="material-symbols-outlined text-secondary-container text-3xl mb-3 block" style="font-variation-settings:'FILL' 1">verified</span>
+        <h3 class="font-display font-bold text-white text-lg mb-2">Guaranteed</h3>
+        <p class="text-inverse-primary text-sm">12-month workmanship guarantee on all work. Compliance certificate provided.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FAQ ════════════════════════════════════════════════════ -->
+<section class="py-20 md:py-28 bg-surface-container-low" id="faq">
+  <div class="max-w-3xl mx-auto px-4 md:px-6">
+    <div class="reveal text-center mb-12">
+      <span class="font-mono text-xs text-on-surface-variant tracking-widest uppercase">Common Questions</span>
+      <h2 class="font-display font-bold text-4xl text-primary mt-2 mb-3">Frequently Asked Questions</h2>
+      <div class="electric-divider mx-auto"></div>
+    </div>
+    <div class="reveal flex flex-col gap-3">
+      <div class="faq-item bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+        <div class="faq-toggle flex items-center justify-between p-5 gap-4">
+          <span class="font-display font-semibold text-primary text-sm md:text-base">How quickly can you respond to an emergency?</span>
+          <span class="faq-icon material-symbols-outlined text-secondary-container flex-shrink-0">add</span>
+        </div>
+        <div class="faq-answer px-5 text-on-surface-variant text-sm leading-relaxed"><div class="pb-5">Our average emergency response time is 45 minutes across Greater Brisbane. We operate 24 hours a day, 7 days a week including public holidays. Call us on 0123 456 789 and we'll dispatch an electrician immediately.</div></div>
+      </div>
+      <div class="faq-item bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+        <div class="faq-toggle flex items-center justify-between p-5 gap-4">
+          <span class="font-display font-semibold text-primary text-sm md:text-base">Do you provide free quotes?</span>
+          <span class="faq-icon material-symbols-outlined text-secondary-container flex-shrink-0">add</span>
+        </div>
+        <div class="faq-answer px-5 text-on-surface-variant text-sm leading-relaxed"><div class="pb-5">Yes, always. Every quote is 100% free and comes with no obligation whatsoever. We assess your job, provide a fixed price upfront, and you decide if you want to proceed. No sneaky call-out fees hidden in the quote.</div></div>
+      </div>
+      <div class="faq-item bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+        <div class="faq-toggle flex items-center justify-between p-5 gap-4">
+          <span class="font-display font-semibold text-primary text-sm md:text-base">Are you licensed and insured?</span>
+          <span class="faq-icon material-symbols-outlined text-secondary-container flex-shrink-0">add</span>
+        </div>
+        <div class="faq-answer px-5 text-on-surface-variant text-sm leading-relaxed"><div class="pb-5">Absolutely. VoltMaster Electric holds Electrical Contractor Licence 123456C issued by Fair Trading QLD. We are fully insured with public liability and workers compensation insurance, and are accredited Master Electricians Australia members.</div></div>
+      </div>
+      <div class="faq-item bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+        <div class="faq-toggle flex items-center justify-between p-5 gap-4">
+          <span class="font-display font-semibold text-primary text-sm md:text-base">What areas do you service?</span>
+          <span class="faq-icon material-symbols-outlined text-secondary-container flex-shrink-0">add</span>
+        </div>
+        <div class="faq-answer px-5 text-on-surface-variant text-sm leading-relaxed"><div class="pb-5">We service all of Greater Brisbane including the CBD, inner suburbs, and surrounding areas including Ipswich, Logan, Moreton Bay, and the Redlands. If you're unsure whether we cover your suburb, give us a call — we likely do!</div></div>
+      </div>
+      <div class="faq-item bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+        <div class="faq-toggle flex items-center justify-between p-5 gap-4">
+          <span class="font-display font-semibold text-primary text-sm md:text-base">Do you offer a workmanship guarantee?</span>
+          <span class="faq-icon material-symbols-outlined text-secondary-container flex-shrink-0">add</span>
+        </div>
+        <div class="faq-answer px-5 text-on-surface-variant text-sm leading-relaxed"><div class="pb-5">Yes — every job comes with a 12-month workmanship guarantee. If any issue arises from our work within that period, we'll return and fix it at absolutely no charge. We also pass on all manufacturer warranties for any parts and equipment we install.</div></div>
+      </div>
+      <div class="faq-item bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+        <div class="faq-toggle flex items-center justify-between p-5 gap-4">
+          <span class="font-display font-semibold text-primary text-sm md:text-base">Can I get solar installed and claim the QLD rebate?</span>
+          <span class="faq-icon material-symbols-outlined text-secondary-container flex-shrink-0">add</span>
+        </div>
+        <div class="faq-answer px-5 text-on-surface-variant text-sm leading-relaxed"><div class="pb-5">Yes! Our solar installations are carried out by CEC-accredited installers, which means you're eligible to claim the Small-scale Technology Certificates (STCs) rebate through the federal government scheme. We handle the paperwork and apply the rebate directly to your quote, so you don't have to do a thing.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ════════════════════════════════════════════════════ -->
+<section class="py-20 bg-primary-container">
+  <div class="reveal max-w-site mx-auto px-4 md:px-6 text-center">
+    <h2 class="font-display font-bold text-white text-4xl md:text-5xl mb-4">Ready to Get Started?</h2>
+    <p class="text-inverse-primary text-lg max-w-xl mx-auto mb-10">Free quotes, fixed pricing, and a 12-month guarantee. What's not to love?</p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="contact.html" class="btn-press cta-shimmer text-on-secondary-container font-mono font-bold text-sm px-10 py-4 rounded-xl flex items-center justify-center gap-2">GET A FREE QUOTE<span class="material-symbols-outlined">arrow_forward</span></a>
+      <a href="tel:0123456789" class="btn-press border-2 border-white/30 text-white font-mono font-bold text-sm px-10 py-4 rounded-xl hover:bg-white/10 transition-colors flex items-center justify-center gap-2"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">call</span>0123 456 789</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ════════════════════════════════════════════════ -->
+<footer class="bg-primary-container border-t-4 border-secondary-container">
+  <div class="max-w-site mx-auto px-4 md:px-6 py-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+    <div>
+      <a href="index.html" class="flex items-center gap-2 font-display font-extrabold text-xl text-white mb-4"><span class="material-symbols-outlined text-secondary-container text-2xl" style="font-variation-settings:'FILL' 1">bolt</span>VoltMaster</a>
+      <p class="text-on-primary-container text-sm leading-relaxed mb-6">Brisbane's premium electrical service provider. Safe, reliable, and precise since 2009.</p>
+      <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-error animate-pulse block"></span><span class="font-mono text-xs text-secondary-container">AVAILABLE NOW — 24/7</span></div>
+    </div>
+    <div>
+      <h4 class="font-mono text-xs font-bold text-secondary-container tracking-widest mb-4">SERVICES</h4>
+      <ul class="flex flex-col gap-2 text-sm text-on-primary-container">
+        <li><a href="services.html" class="hover:text-secondary-container transition-colors">Residential</a></li>
+        <li><a href="services.html" class="hover:text-secondary-container transition-colors">Commercial</a></li>
+        <li><a href="services.html" class="hover:text-secondary-container transition-colors">Emergency 24/7</a></li>
+        <li><a href="services.html" class="hover:text-secondary-container transition-colors">Solar & EV</a></li>
+        <li><a href="services.html" class="hover:text-secondary-container transition-colors">Switchboards</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-mono text-xs font-bold text-secondary-container tracking-widest mb-4">COMPANY</h4>
+      <ul class="flex flex-col gap-2 text-sm text-on-primary-container">
+        <li><a href="about.html"   class="hover:text-secondary-container transition-colors">About Us</a></li>
+        <li><a href="contact.html" class="hover:text-secondary-container transition-colors">Contact</a></li>
+        <li><a href="#"            class="hover:text-secondary-container transition-colors">Privacy Policy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-mono text-xs font-bold text-secondary-container tracking-widest mb-4">CONTACT</h4>
+      <ul class="flex flex-col gap-3 text-sm text-on-primary-container">
+        <li><a href="tel:0123456789" class="flex items-start gap-2 hover:text-secondary-container transition-colors"><span class="material-symbols-outlined text-base mt-0.5">call</span><span>0123 456 789<br/><span class="text-xs text-secondary-container font-mono">24/7 EMERGENCY</span></span></a></li>
+        <li><a href="mailto:info@voltmaster.com.au" class="flex items-center gap-2 hover:text-secondary-container transition-colors"><span class="material-symbols-outlined text-base">mail</span>info@voltmaster.com.au</a></li>
+        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-base">location_on</span>Brisbane, QLD</li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10 py-5 text-center px-4">
+    <p class="text-on-primary-container text-xs">© 2025 VoltMaster Electric. Licensed & Insured. ABN: 12 345 678 901 | Lic: 123456C</p>
+  </div>
+</footer>
+
+<script src="js/animations.js"></script>
+<script src="js/chatbot.js"></script>
+</body>
+</html>
